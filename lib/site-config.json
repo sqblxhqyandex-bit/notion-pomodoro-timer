@@ -674,13 +674,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in"
-    ]
-  },
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -819,5 +812,12 @@
       ]
     }
   ],
-  "footerNote": "An independent site, not affiliated with or endorsed by Notion."
+  "footerNote": "An independent site, not affiliated with or endorsed by Notion.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in"
+    ]
+  }
 }
