@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@import "./frame-theme.css";
+
+/* This site's stylesheet. It is the site's own file: its engineer writes the
+   look here (the :root colour, font, radius and motion values, the base
+   styles, anything else). The geometry is the platform's: app/frame.css
+   (imported first, by app/layout.tsx and components/Layout.tsx) sets the
+   page's lines, the spacing and type scale and the control sizes, and the
+   line above adds its names beside Tailwind's own (p-group, gap-related,
+   text-2, max-w-content; app/frame-theme.css lists them). The block below names Tailwind colour and
+   radius utilities after the site's CSS variables (bg-accent → var(--accent),
+   rounded-control → var(--radius-control), …); a variable the site does not
+   define paints nothing. Rename, extend or delete it as the design needs. */
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-foreground: var(--text);
+  --color-muted: var(--text-muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-on-accent: var(--on-accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-line: var(--accent-line);
+  --color-secondary: var(--secondary);
+  --color-secondary-ink: var(--secondary-ink);
+  --color-secondary-soft: var(--secondary-soft);
+  --color-secondary-line: var(--secondary-line);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --color-ok-ink: var(--ok-ink);
+  --color-warn-ink: var(--warn-ink);
+  --color-bad-ink: var(--bad-ink);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad-soft: var(--bad-soft);
+  --color-ok-line: var(--ok-line);
+  --color-warn-line: var(--warn-line);
+  --color-bad-line: var(--bad-line);
+
+  --radius-panel: var(--radius);
+  --radius-control: var(--radius-control);
+}
+:root{--background:#ffffff;--surface:#fff;--surface-alt:#d9f1eb;--text:#102e2a;--text-muted:color-mix(in srgb, var(--text) 75%, var(--background));--accent:#07564d;--on-accent:#fff;--line:#5b807a;--radius:12px;--radius-control:8px}*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;line-height:1.55}a{color:inherit}button,input{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #123e38;outline-offset:3px}.skip-link{position:absolute;left:-9999px}.skip-link:focus{left:1rem;top:1rem;z-index:20;background:white;color:#102e2a}.site-header{background:#fff;color:#102e2a}.site-bar,.footer-inner{max-width:1200px;margin:auto;padding:16px 24px;display:flex;align-items:center;gap:32px}.brand{font-weight:700;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}.brand img{width:32px}.brand-mark{font-size:28px}.site-bar nav{display:flex;gap:24px}.site-bar a{text-decoration:none}.site-bar nav a:hover{text-decoration:underline}.site-footer{background:#d9f1eb;color:#102e2a;padding:48px 0}.footer-inner{align-items:flex-start;justify-content:space-between;flex-wrap:wrap}.footer-inner ul{list-style:none;padding:0}.footer-inner li{margin:8px 0}.ss-hero-tool{background:#087467;color:white}.ss-hero-tool h1{text-align:center;font-size:clamp(28px,3vw,42px);margin:0 0 20px}.ss-tool{max-width:720px;margin:auto;background:#d9f1eb!important;color:#102e2a;border:0!important;border-radius:16px;padding:28px!important;text-align:center}.timer-tabs{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.timer-tabs button,.actions button{border:2px solid #07564d;background:transparent;color:#07564d;border-radius:8px;min-height:44px;padding:9px 20px}.timer-tabs button[aria-pressed=true]{background:#07564d;color:white}.clock{font-size:clamp(76px,13vw,140px);font-weight:700;line-height:1.25;letter-spacing:-.05em;font-variant-numeric:tabular-nums}.ss-tool progress{width:min(100%,420px);height:10px;accent-color:#07564d}.timer-message:empty,.ss-tool p:empty{display:none}.actions{display:flex;justify-content:center;gap:10px;margin:20px 0}.actions .primary{background:#07564d;color:white;min-width:180px}.actions button:hover,.timer-tabs button:hover{background:#06463f;color:white}.actions button:active,.timer-tabs button:active{background:#02332e;color:white}.copy{border:0;background:none;text-decoration:underline;color:#07564d;min-height:44px}.ss-tool-more{text-align:left;margin-top:12px}.ss-tool-more summary{cursor:pointer;min-height:44px}.settings{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.settings label{display:grid;gap:6px}.settings input{width:100%;padding:10px;border:2px solid #5b807a;border-radius:8px;background:white}.ss-section{background:white;color:#102e2a}.closing{background:white;color:#07564d;text-align:center;padding:48px}.closing a{font-weight:700}.ss-faq{background:white;color:#102e2a}@media(max-width:600px){.site-bar{gap:12px;padding:12px 16px;flex-wrap:wrap}.brand{font-size:15px}.site-bar nav{gap:12px;font-size:14px}.ss-tool{padding:18px!important}.actions{gap:6px}.actions button{padding:8px 12px}.actions .primary{min-width:120px}.settings{grid-template-columns:1fr}.footer-inner{gap:24px}.clock{font-size:78px}}
+.inner-page{background:#fff;color:#102e2a;min-height:70vh}.inner-heading{max-width:1200px;margin:auto;padding:72px 32px 32px}.inner-heading h1{font-size:clamp(2.3rem,5vw,4rem);line-height:1.08;max-width:16ch}.inner-heading p{max-width:68ch;line-height:1.6}.contact-form{display:grid;gap:16px;max-width:650px}.contact-form label{display:grid;gap:6px}.contact-form input,.contact-form textarea{border:2px solid #42766e;border-radius:8px;padding:12px;color:#102e2a;background:#fff}.contact-form textarea{min-height:160px}.contact-form button{background:#07564d;color:white;border:0;border-radius:8px;padding:14px 24px;cursor:pointer}
+
+/* Align the chrome and reading headings to the same feature line. */
+@media (min-width: 1248px) { .site-bar,.footer-inner { padding-left:0; padding-right:0; } }
+.inner-heading { max-width:1200px; padding-left:0; padding-right:0; }
+@media (max-width: 1247px) { .inner-heading { margin-left:24px; margin-right:24px; } }
+@media (max-width: 600px) { .inner-heading { margin-left:16px; margin-right:16px; } }
+.ss-faq { padding:24px; }
+.ss-hero { background:#087467; color:#fff; }
+.ss-header { color:#102e2a; }
+.ss-faq,.ss-faq-item { border:0!important; }
