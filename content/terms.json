@@ -1,0 +1,42 @@
+{
+  "title": "Notion Pomodoro Timer | Terms of Service",
+  "description": "Read the terms for using Notion Pomodoro Timer and its plans.",
+  "h1": "Terms of Service",
+  "heroText": "These terms apply when you use Notion Pomodoro Timer or purchase a plan.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "use",
+      "title": "Using the timer",
+      "body": "Use the timer lawfully and do not interfere with the service or other visitors. Your browser and device may affect how the timer behaves."
+    },
+    {
+      "id": "plans",
+      "title": "Purchases and refunds",
+      "body": "Subscription details are shown before checkout. See the [refund policy](/refund/) for requests and the [pricing page](/pricing/) for plan details."
+    },
+    {
+      "id": "independence",
+      "title": "Independent service",
+      "body": "Notion Pomodoro Timer is independent and is not affiliated with or endorsed by Notion."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Terms",
+        "item": "https://site.example/terms/"
+      }
+    ]
+  }
+}

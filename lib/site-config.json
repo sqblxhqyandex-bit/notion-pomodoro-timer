@@ -1,0 +1,804 @@
+{
+  "title": "Notion Pomodoro Timer",
+  "description": "Run a focus timer, customize your rhythm and embed it in your Notion page.",
+  "brandName": "Notion Pomodoro Timer",
+  "domain": "notion-pomodoro-timer.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Notion Pomodoro Timer | Free Focus Timer",
+    "description": "Use a free Notion Pomodoro timer to focus, take breaks and add a timer to your notes with a copyable embed link.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Timer",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "f88ae37ed174cfb9b43ba6f054bcbd332dbf1e0e9b730461e0d329926123ef03",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:f4770d4bad45af3a40cc5452ed7f61c9ee2d8bea0b7fec4e872612a25467a444",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-13"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Notion Pomodoro Timer Pricing",
+    "description": "Compare Notion Pomodoro Timer pricing for focus sessions, saved history and profiles.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "a96b5731e3fcd6e4bf38a9a897a2b45320f57b9679d8739aefba8e6b5837eb37",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:d71bbf49097e21ca7fe75959bff1ff5e48dcbfd028bfeab66e62259a700a8bf1",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-13"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "Notion Pomodoro Timer | About",
+    "description": "About this independent timer for people who study with Notion.",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "About",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/about/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "f0b9b78a1d6e6f8dd240e9a54b549ad854a20525d1eef3b4fcecd21bd39f44e0",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:69bc8d7170b579d99232ea89cd5744d5e8054dc159aa12b9e51d4ef6d7b353e9",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-13"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Notion Pomodoro Timer | Contact",
+    "description": "Contact Notion Pomodoro Timer about the timer, billing or privacy.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "1058cea5624154938ea4400c3adc37e72fe4f9dd894a71122171ec60c2693e05",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:fe0312c2059839b0b8772a58da81a6d05e045e59b32dc43c69e0f2cdfb4098a8",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-13"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Notion Pomodoro Timer | Privacy Policy",
+    "description": "Read how Notion Pomodoro Timer handles information you provide.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "f4a5327cb8a121494cff77108ae8be1c3c89524de5f30d1122e9c3821556a1d3",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:efea27edc727a04d062d6611c42057fa2dc4435ddfeb2fc6b54cadf7af5a6e90",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-13"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Notion Pomodoro Timer | Terms of Service",
+    "description": "Read the terms for using Notion Pomodoro Timer and its plans.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "771b9e779147d07ab405a44ecbb809dd6f76d72984ff7a89cf925428dbe8da04",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:d43136b0e5cf2f4b57c7d10bf6909d0c06169224a051fa01e704c3e4da8e20ff",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-13"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Notion Pomodoro Timer | Cookie Policy",
+    "description": "Learn about browser storage and privacy at Notion Pomodoro Timer.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Notion Pomodoro Timer | Cookie Policy",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "aa2f42b977836fc63f0d328e892daf6d32a0dcbe9852f27783f12dcc6cc8de46",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:b9b98a3b8b02f835880c795b29dfe9f607bfd3bb59cfd48b567df545098bc003",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-13"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Notion Pomodoro Timer | Refund Policy",
+    "description": "Find out how to request a refund for a Notion Pomodoro Timer purchase.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "Notion Pomodoro Timer | Refund Policy",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "9c550136fa29b554eca4fd1a839bbbaa1cbcb0139a86c8770e4f21980e25771c",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:9954e3dc9cba167f21437afb83e03349857b519f342d6d601ca8769aabe32b5d",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-13"
+  }
+],
+  "nav": [
+  {
+    "label": "Timer",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#087467",
+  "surface": "#ffffff",
+  "text": "#102e2a",
+  "accent": "#07564d",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "",
+    ""
+  ],
+  "typeScale": 1.25,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 80,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#087467",
+    "surface": "#ffffff",
+    "text": "#102e2a",
+    "accent": "#07564d",
+    "secondary": "#d9f1eb",
+    "gradient": {
+      "angle": 150,
+      "from": "#087064",
+      "to": "#086b5f"
+    },
+    "font": "'DM Sans', sans-serif",
+    "headingFont": "'DM Sans', sans-serif"
+  },
+  "variantDefaults": {
+    "tool": ""
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1,
+      "section": 1.1
+    },
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.8,
+      "distance": 0.8,
+      "ease": "ease-out"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Make room for focus.",
+    "lede": "Run a focus and break timer beside your notes, then embed the rhythm that works for you."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "label": "Notion Pomodoro Timer"
+      },
+      {
+        "type": "tool",
+        "variant": "大读数与真实阶段进度同处一块计时面",
+        "source": "timer",
+        "capability": "focus-timer"
+      },
+      {
+        "type": "steps",
+        "source": "embed"
+      },
+      {
+        "type": "prose",
+        "source": "use-cases"
+      },
+      {
+        "type": "prose",
+        "source": "limitations"
+      },
+      {
+        "type": "prose",
+        "source": "choose-plan"
+      },
+      {
+        "type": "actions",
+        "source": "start-again"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "cards",
+          "variant": "并列方案、账期切换和各自结账动作",
+          "source": "plans"
+        },
+        {
+          "type": "table",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/about/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "how-it-works"
+        },
+        {
+          "type": "media",
+          "source": "scope"
+        },
+        {
+          "type": "prose",
+          "source": "scope"
+        },
+        {
+          "type": "prose",
+          "source": "owner"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "actions",
+          "variant": "真实联系表单及发送状态",
+          "source": "timer-support"
+        },
+        {
+          "type": "prose",
+          "source": "other-requests"
+        },
+        {
+          "type": "prose",
+          "source": "outside-scope"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "information"
+        },
+        {
+          "type": "prose",
+          "source": "requests"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "use"
+        },
+        {
+          "type": "prose",
+          "source": "plans"
+        },
+        {
+          "type": "prose",
+          "source": "independence"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "storage"
+        },
+        {
+          "type": "prose",
+          "source": "choices"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "request"
+        },
+        {
+          "type": "prose",
+          "source": "review"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "label": "Notion Pomodoro Timer"
+        },
+        {
+          "type": "tool",
+          "variant": "大读数与真实阶段进度同处一块计时面",
+          "source": "timer",
+          "capability": "focus-timer"
+        },
+        {
+          "type": "steps",
+          "source": "embed"
+        },
+        {
+          "type": "prose",
+          "source": "use-cases"
+        },
+        {
+          "type": "prose",
+          "source": "limitations"
+        },
+        {
+          "type": "prose",
+          "source": "choose-plan"
+        },
+        {
+          "type": "actions",
+          "source": "start-again"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "focus-timer",
+    "title": "Focus timer",
+    "jtbd": "Run a configurable focus and break countdown with start, pause, reset, skip, completion feedback, and a copyable Notion embed link that preserves timer settings.",
+    "inputs": [
+      {
+        "id": "focus",
+        "kind": "number",
+        "label": "Focus minutes",
+        "required": true
+      },
+      {
+        "id": "short",
+        "kind": "number",
+        "label": "Short break minutes",
+        "required": true
+      },
+      {
+        "id": "long",
+        "kind": "number",
+        "label": "Long break minutes",
+        "required": true
+      }
+    ],
+    "output": {
+      "label": "Timer",
+      "description": "实时倒计时、阶段进度及保留设置的可复制嵌入地址；默认 25、5、15 分钟，四轮后长休。使用结束时间戳恢复，暂停保存剩余时间；结束时宣布下一阶段，不保证关闭页面后的通知。"
+    },
+    "acceptance": [
+      {
+        "id": "default",
+        "given": {
+          "focus": "25",
+          "short": "5",
+          "long": "15"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "25:00"
+          }
+        ]
+      },
+      {
+        "id": "custom",
+        "given": {
+          "focus": "50",
+          "short": "10",
+          "long": "15"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "50:00"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Timer settings and countdown run in your browser."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Run a configurable focus and break countdown with start, pause, reset, skip, completion feedback, and a copyable Notion embed link that preserves timer settings."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "e5397770a3b6a61dd1db697c3dbae2de5e5f9c2aa224c53adfbd055c2d6ce29a",
+  "assetPlan": [
+  {
+    "path": "/images/entities/usage-per-month.svg",
+    "subject": "Usage per month",
+    "purpose": "",
+    "alt": "Usage per month",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Usage per month",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/saved-sessions-per-month.svg",
+    "subject": "Saved sessions per month",
+    "purpose": "",
+    "alt": "Saved sessions per month",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Saved sessions per month",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/history-days.svg",
+    "subject": "History days",
+    "purpose": "",
+    "alt": "History days",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "History days",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/saved-profiles.svg",
+    "subject": "Saved profiles",
+    "purpose": "",
+    "alt": "Saved profiles",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Saved profiles",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#087467;--surface:#ffffff;--text:#102e2a;--accent:#07564d;--on-accent:#ffffff;--surface-alt:#d9f1eb;--line:#42766e;--radius:12px;font-family:'DM Sans',sans-serif}body{background:var(--background);color:#ffffff}.ss-tool,.ss-section,.ss-footer{background:var(--surface);color:var(--text)}button:hover{filter:brightness(.85)}button:active{filter:brightness(.7)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #102e2a;outline-offset:3px}button:disabled{opacity:.5}input:hover{border-color:#07564d}@media (prefers-reduced-motion:reduce){*{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "focus-timer"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Timer",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "About",
+        "href": "/about/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Policies",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refunds",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "An independent site, not affiliated with or endorsed by Notion."
+}

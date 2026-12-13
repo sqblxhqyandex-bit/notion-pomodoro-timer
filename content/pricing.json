@@ -1,0 +1,145 @@
+{
+  "title": "Notion Pomodoro Timer Pricing",
+  "description": "Compare Notion Pomodoro Timer pricing for focus sessions, saved history and profiles.",
+  "h1": "Notion Pomodoro Timer Pricing",
+  "heroText": "Choose a plan for your focus routine, from a simple timer to saved sessions and profiles.",
+  "ctas": [
+    {
+      "label": "Choose Plus monthly",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "plus",
+      "provider": "stripe"
+    },
+    {
+      "label": "Choose Plus yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "plus_yearly",
+      "provider": "stripe"
+    },
+    {
+      "label": "Choose Studio monthly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio",
+      "provider": "stripe"
+    },
+    {
+      "label": "Choose Studio yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio_yearly",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Find the plan that fits your routine.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. Run a focus session and make an embed link for Notion."
+        },
+        {
+          "title": "Plus",
+          "body": "For a personal routine: $3 a month; yearly: $2.50 a month, billed $30 yearly, save 17%. Save sessions and profiles."
+        },
+        {
+          "title": "Studio",
+          "body": "For a larger session history: $5 a month; yearly: $4.17 a month, billed $50 yearly, save 17%. Keep more saved sessions and profiles."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Compare plans",
+      "body": "Compare paid plan limits.",
+      "table": {
+        "caption": "Paid plan limits",
+        "columns": [
+          "Feature",
+          "Plus",
+          "Studio"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Usage per month",
+              "10,000",
+              "10,000"
+            ]
+          },
+          {
+            "cells": [
+              "Saved sessions per month",
+              "300",
+              "1,000"
+            ]
+          },
+          {
+            "cells": [
+              "History days",
+              "90",
+              "365"
+            ]
+          },
+          {
+            "cells": [
+              "Saved profiles",
+              "3",
+              "10"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Secure checkout. Cancel anytime."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How does billing work?",
+      "answer": "Your subscription renews at the billing interval you select until you cancel."
+    },
+    {
+      "question": "How do I cancel?",
+      "answer": "Contact us through the [support form](/contact/) for help with your subscription."
+    },
+    {
+      "question": "Can I request a refund?",
+      "answer": "You can request a refund through the [contact form](/contact/). See the [refund policy](/refund/) for details."
+    },
+    {
+      "question": "Can I try the timer before choosing?",
+      "answer": "Yes. Use the [free focus timer](/) before selecting a plan."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Pricing",
+        "item": "https://site.example/pricing/"
+      }
+    ]
+  }
+}

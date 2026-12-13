@@ -1,0 +1,9 @@
+{
+  "available": [
+    "/images/entities/usage-per-month.svg",
+    "/images/entities/saved-sessions-per-month.svg",
+    "/images/entities/history-days.svg",
+    "/images/entities/saved-profiles.svg"
+  ],
+  "missing": []
+}

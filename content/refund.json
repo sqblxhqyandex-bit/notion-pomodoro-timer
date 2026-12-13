@@ -1,0 +1,24 @@
+{
+  "title": "Notion Pomodoro Timer | Refund Policy",
+  "description": "Find out how to request a refund for a Notion Pomodoro Timer purchase.",
+  "h1": "Refund Policy",
+  "heroText": "If you have a problem with a purchase, you can ask for a refund.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "request",
+      "title": "Request a refund",
+      "body": "Use the [contact form](/contact/) and include the purchase date, plan and a description of the problem. Do not send your full payment card number."
+    },
+    {
+      "id": "review",
+      "title": "How requests are handled",
+      "body": "The owner will review your request and respond. Your applicable legal rights are not affected. See the [terms of service](/terms/) for other purchase terms."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund Policy"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Notion Pomodoro Timer | Cookie Policy",
+  "description": "Learn about browser storage and privacy at Notion Pomodoro Timer.",
+  "h1": "Cookie Policy",
+  "heroText": "This page explains browser storage used when you visit Notion Pomodoro Timer.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "storage",
+      "title": "Browser storage",
+      "body": "Your browser may store information needed to operate the site and remember your preferences."
+    },
+    {
+      "id": "choices",
+      "title": "Your choices",
+      "body": "You can manage stored site data in your browser settings. For questions or deletion requests, use the [contact form](/contact/); read the [privacy policy](/privacy/) for more on information you provide."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Notion Pomodoro Timer | Privacy Policy",
+  "description": "Read how Notion Pomodoro Timer handles information you provide.",
+  "h1": "Privacy Policy",
+  "heroText": "This policy explains how information you provide to Notion Pomodoro Timer is handled.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "information",
+      "title": "Information you provide",
+      "body": "Messages sent through the contact form are kept so the owner can respond. If you purchase a plan, the payment provider handles payment details."
+    },
+    {
+      "id": "requests",
+      "title": "Privacy requests",
+      "body": "To ask about your information or request deletion, use the [contact form](/contact/). Include enough detail to identify your request without sending sensitive payment details."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Privacy",
+        "item": "https://site.example/privacy/"
+      }
+    ]
+  }
+}
