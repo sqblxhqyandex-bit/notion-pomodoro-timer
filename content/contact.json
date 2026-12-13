@@ -1,0 +1,42 @@
+{
+  "title": "Notion Pomodoro Timer | Contact",
+  "description": "Contact Notion Pomodoro Timer about the timer, billing or privacy.",
+  "h1": "Contact",
+  "heroText": "Write to Notion Pomodoro Timer using the form on this page.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "timer-support",
+      "title": "Timer support",
+      "body": "For a focus session or short break that looks wrong, include the settings you used, the result and what you expected. For example, tell us if a break set to 5 minutes or an attempt to pause the timer behaved differently than expected."
+    },
+    {
+      "id": "other-requests",
+      "title": "Other requests",
+      "body": "For a feature suggestion, describe what you need. For a billing or privacy request, include the account details needed to locate it, but never send payment card details in your message. Review our [privacy policy](/privacy/) for more information."
+    },
+    {
+      "id": "outside-scope",
+      "title": "What we cannot do",
+      "body": "We cannot change your Notion account or troubleshoot services operated by Notion."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Contact",
+        "item": "https://site.example/contact/"
+      }
+    ]
+  }
+}

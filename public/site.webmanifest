@@ -1,0 +1,16 @@
+{
+  "name": "Notion Pomodoro Timer",
+  "short_name": "Notion Pomodoro Timer",
+  "description": "Run a focus timer, customize your rhythm and embed it in your Notion page.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#087467",
+  "theme_color": "#087467",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

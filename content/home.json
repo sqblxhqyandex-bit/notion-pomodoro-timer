@@ -1,0 +1,183 @@
+{
+  "title": "Notion Pomodoro Timer | Free Focus Timer",
+  "description": "Use a free Notion Pomodoro timer to focus, take breaks and add a timer to your notes with a copyable embed link.",
+  "h1": "Notion Pomodoro Timer",
+  "heroText": "Use this free Notion Pomodoro timer to work through a focus session and a break, then put the timer beside your notes. No account is needed for the timer or its embed link.",
+  "ctas": [
+    {
+      "label": "Start focusing",
+      "href": "/#timer",
+      "primary": true
+    },
+    {
+      "label": "Compare plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "timer",
+      "title": "Your focus rhythm",
+      "body": "A focus timer gives one task a defined place in your day and marks when it is time to stop. Start with the default rhythm or adapt the lengths to your work.",
+      "items": [
+        {
+          "title": "Focus",
+          "body": "The default focus period is 25 minutes. Pick a task small enough to make progress on in that time, such as reviewing one lecture or drafting a paragraph."
+        },
+        {
+          "title": "Short break",
+          "body": "The default short break is 5 minutes. Use it to step away from the screen, stretch, or get water before returning to your notes."
+        },
+        {
+          "title": "Long break",
+          "body": "After four focus periods, the default long break is 15 minutes. It gives a longer stopping point before the next set of work."
+        },
+        {
+          "title": "Change the pace",
+          "body": "If a task needs more uninterrupted time, try 50 minutes of focus followed by 10 minutes of rest. Adjust the rhythm to suit the work rather than treating a preset as a rule."
+        }
+      ]
+    },
+    {
+      "id": "embed",
+      "title": "Add it to Notion",
+      "body": "Place the timer widget on the page where you study or plan. [Notion’s embed guide](https://www.notion.com/help/embed-and-connect-other-apps) explains how to add and arrange embedded content.",
+      "steps": [
+        {
+          "title": "Try your rhythm",
+          "body": "Run the timer here first and decide which focus and break lengths fit the task. You can pause, reset or skip a period when your plans change."
+        },
+        {
+          "title": "Copy the link",
+          "body": "Copy the embed link after setting the timer up. The link carries the timer settings, so keep the complete address when you paste it."
+        },
+        {
+          "title": "Create the embed",
+          "body": "Open your Notion page, add an embed block, paste the address and create the embed. Place it near the notes or task list you intend to use."
+        },
+        {
+          "title": "Fit your page",
+          "body": "Resize the block to give the countdown and its actions enough room. Start a session inside the embedded timer to check that it is usable in your layout."
+        },
+        {
+          "title": "Update a setup",
+          "body": "When you change settings here, copy the new link and replace the old embed. An earlier link does not update itself when you make a new one."
+        }
+      ]
+    },
+    {
+      "id": "use-cases",
+      "title": "Make room for work",
+      "body": "Put the countdown where your next action is already visible, rather than building a separate workspace around it.",
+      "items": [
+        {
+          "title": "Study notes",
+          "body": "Keep the timer beside a lecture outline. Give the next period one concrete aim, such as explaining a concept in your own words or working through a practice question."
+        },
+        {
+          "title": "Daily plan",
+          "body": "Place it close to today’s list. Choose one item before beginning, and leave the remaining items for later periods instead of switching between them."
+        },
+        {
+          "title": "Writing project",
+          "body": "Keep the draft and its source notes nearby. Use one interval to produce a rough passage and another to revise it, rather than trying to finish every stage at once."
+        },
+        {
+          "title": "Large assignments",
+          "body": "Break a broad assignment into actions you can begin: locate a source, outline an argument, or check an answer. A completed interval can show where to pick up next."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "When plans change",
+      "body": "The timer runs in your browser. Device and browser restrictions can affect what happens while a page is in the background, so check the display when you return.",
+      "items": [
+        {
+          "title": "Return after an interruption",
+          "body": "On return, the remaining time is recalculated against the clock. If you deliberately paused, resume when you are ready rather than counting the interruption as work."
+        },
+        {
+          "title": "Sound and closed pages",
+          "body": "A browser may restrict sound, and a closed page cannot be relied on to alert you. For an important deadline, use a separate reminder as well."
+        },
+        {
+          "title": "If an embed fails",
+          "body": "Check that the full link was pasted into an embed rather than a bookmark. Try the page in a browser, then [contact support](/contact/) with what happened and the device you used."
+        }
+      ]
+    },
+    {
+      "id": "choose-plan",
+      "title": "Keep your history",
+      "body": "The free timer completes focus and break periods without saving account history. Paid plans add saved history and reusable appearance profiles; compare the details on the [plans and pricing page](/pricing/)."
+    },
+    {
+      "id": "start-again",
+      "title": "Ready to focus?",
+      "body": "Return to the timer and begin your next session.",
+      "items": [
+        {
+          "title": "Start focusing",
+          "body": "[Start focusing](/#timer)"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the timer write time into a Notion database?",
+      "answer": "No. The embedded timer is for working beside your notes; it does not write entries into your database."
+    },
+    {
+      "question": "Do I need to connect my Notion account?",
+      "answer": "No. The public embed does not require you to authorize a Notion account or provide its credentials."
+    },
+    {
+      "question": "Can I use the timer without embedding it?",
+      "answer": "Yes. Run it directly on this page when you want a countdown without adding it to a workspace."
+    },
+    {
+      "question": "What happens when a focus period ends?",
+      "answer": "The timer shows completion feedback and the next break. You can decide when to begin it; automatic start is off by default."
+    },
+    {
+      "question": "Where can I ask about my data?",
+      "answer": "Read the [privacy policy](/privacy/) for how account and payment information is handled, or use the contact form for a privacy request."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Notion Pomodoro Timer",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web browser",
+        "description": "A focus and break timer with a copyable Notion embed link."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does the timer write time into a Notion database?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The embedded timer is for working beside your notes; it does not write entries into your database."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to connect my Notion account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The public embed does not require you to authorize a Notion account or provide its credentials."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
