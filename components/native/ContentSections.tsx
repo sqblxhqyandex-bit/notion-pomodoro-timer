@@ -1,0 +1,3 @@
+import {Section, Faq, inline} from '../Layout';
+import type {PageContent} from '../../lib/content';
+export function ContentSections({content}:{content:PageContent}) {return <>{content.sections.map(s=><Section key={s.id} id={s.id} title={s.title} lead={s.body}>{s.items?.map(i=><div key={i.title}><h3>{i.title}</h3><p>{inline(i.body)}</p></div>)}{s.steps?.map(i=><div key={i.title}><h3>{i.title}</h3><p>{inline(i.body)}</p></div>)}{s.table && <div className="ss-scroll"><table><caption>{s.table.caption}</caption><thead><tr>{s.table.columns.map(c=><th key={c}>{c}</th>)}</tr></thead><tbody>{s.table.rows.map((r,n)=><tr key={n}>{r.cells.map((c,j)=><td key={j}>{c}</td>)}</tr>)}</tbody></table></div>}</Section>)}{content.faq && <Faq items={content.faq}/>}</>}

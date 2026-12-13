@@ -17,7 +17,8 @@
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
+  start: "Start focus", pause: "Pause", resume: "Resume", reset: "Reset", skip: "Skip", focus: "Focus", short: "Short break", long: "Long break", settings: "More options", focusMinutes: "Focus minutes", shortMinutes: "Short break minutes", longMinutes: "Long break minutes", copy: "Copy embed link", copied: "Copied", timer: "Focus timer", nextPhase: "Session complete. Next: ", copyFailed: "Could not copy the link. Please try again.", progress: "Session progress",
+  email: "Email", message: "Message", send: "Send message", sending: "Sending…", sent: "Your message was sent.", sendError: "Your message could not be sent. Please try again.",
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
 } satisfies Record<string, string>;
 
