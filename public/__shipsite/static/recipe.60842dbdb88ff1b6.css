@@ -1,0 +1,1 @@
+button:hover{filter:brightness(.85)}button:active{filter:brightness(.7)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--text);outline-offset:3px}button:disabled{opacity:.5}input:hover{border-color:var(--accent)}@media (prefers-reduced-motion:reduce){*{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}
