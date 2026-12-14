@@ -333,7 +333,7 @@
         },
         {
           "type": "tool",
-          "variant": "大读数与真实阶段进度同处一块计时面",
+          "variant": "Large countdown and live phase progress on one timer surface",
           "source": "timer",
           "capability": "focus-timer"
         },
@@ -376,7 +376,7 @@
           },
           {
             "type": "cards",
-            "variant": "并列方案、账期切换和各自结账动作",
+            "variant": "Plans side by side, billing period switch and individual checkout actions",
             "source": "plans"
           },
           {
@@ -438,7 +438,7 @@
           },
           {
             "type": "actions",
-            "variant": "真实联系表单及发送状态",
+            "variant": "Real contact form and its send states",
             "source": "timer-support"
           },
           {
@@ -568,7 +568,7 @@
           },
           {
             "type": "tool",
-            "variant": "大读数与真实阶段进度同处一块计时面",
+            "variant": "Large countdown and live phase progress on one timer surface",
             "source": "timer",
             "capability": "focus-timer"
           },
@@ -627,7 +627,7 @@
       ],
       "output": {
         "label": "Timer",
-        "description": "实时倒计时、阶段进度及保留设置的可复制嵌入地址；默认 25、5、15 分钟，四轮后长休。使用结束时间戳恢复，暂停保存剩余时间；结束时宣布下一阶段，不保证关闭页面后的通知。"
+        "description": "Live countdown, phase progress and a copyable embed link that keeps the settings; defaults are 25, 5 and 15 minutes with a long break after four periods. Restores from an end timestamp, pause keeps the remaining time; announces the next phase on completion, and does not guarantee notifications after the page closes."
       },
       "acceptance": [
         {

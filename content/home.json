@@ -123,6 +123,160 @@
           "body": "[Start focusing](/#timer)"
         }
       ]
+    },
+    {
+      "id": "rhythm-presets",
+      "title": "Paste-ready focus rhythms",
+      "body": "Start from a rhythm that matches the work instead of entering three lengths every time. Each link below opens the timer with those settings already filled in, and the same values can be copied into an embed link.",
+      "items": [
+        {
+          "title": "Classic 25/5/15",
+          "body": "Focus 25 minutes, short break 5 minutes, long break 15 minutes. The default rhythm suits reading, notes and assignments that fit in half an hour: [open 25/5/15](/?focus=25&short=5&long=15)."
+        },
+        {
+          "title": "Deep work 50/10/15",
+          "body": "Focus 50 minutes, short break 10 minutes, long break 15 minutes. Use it for drafting, problem sets or a topic that needs a longer uninterrupted stretch: [open 50/10/15](/?focus=50&short=10&long=15)."
+        },
+        {
+          "title": "Short sprint 15/3/10",
+          "body": "Focus 15 minutes, short break 3 minutes, long break 10 minutes. Helpful for clearing small tasks or starting when a full period feels too long: [open 15/3/10](/?focus=15&short=3&long=10)."
+        },
+        {
+          "title": "Study block 45/10/20",
+          "body": "Focus 45 minutes, short break 10 minutes, long break 20 minutes. Fits a lecture, a reading assignment or one pass through a practice paper: [open 45/10/20](/?focus=45&short=10&long=20)."
+        }
+      ]
+    },
+    {
+      "id": "close-tab",
+      "title": "Closing a tab or switching away",
+      "body": "The countdown belongs to the tab, browser window or embedded frame that is running it. Knowing what happens when you leave the page or close it keeps a session predictable.",
+      "items": [
+        {
+          "title": "Switching tabs or apps",
+          "body": "A background tab may update less often, but the timer recalculates the remaining time against the clock when you return, so the display matches the real end of the period."
+        },
+        {
+          "title": "Closing the tab or page",
+          "body": "Closing the browser tab, window or Notion page stops the timer. Nothing keeps running once the page is gone, and no alert arrives after it closes."
+        },
+        {
+          "title": "Pause timer and resume",
+          "body": "Use pause timer when you step away on purpose. The remaining time is kept while the page stays open, and resuming continues from where it stopped; reset starts the period again."
+        },
+        {
+          "title": "Reloading or reopening",
+          "body": "A reload starts a fresh focus countdown. The address keeps focus, short and long settings when they were copied into the link, but a running session is not stored."
+        }
+      ]
+    },
+    {
+      "id": "notion-apps",
+      "title": "Notion desktop and mobile apps",
+      "body": "A timer widget added with an embed block appears wherever the Notion page appears, including the desktop and mobile apps. The timer still runs as a web page inside that app, so the device keeps it alive only while the page is open.",
+      "items": [
+        {
+          "title": "Desktop app",
+          "body": "Open the page that holds the embed, start the timer and keep the page or window open while you work. The countdown stays beside your notes without using a separate browser tab."
+        },
+        {
+          "title": "Mobile app",
+          "body": "The embedded timer can be started on a phone or tablet, but locking the screen or leaving the app may pause its updates. Come back to the page before the period ends to check the display."
+        },
+        {
+          "title": "One link, each device",
+          "body": "Paste the same embed address into the page once and open that page on the device you are using. Each device runs its own countdown, so start the timer on the device in front of you."
+        },
+        {
+          "title": "When the app closes",
+          "body": "Force-closing the app or navigating away ends the embedded session. There are no background alerts afterwards, so set a separate reminder when a deadline matters."
+        }
+      ]
+    },
+    {
+      "id": "multiple-timers",
+      "title": "Multiple timers and sharing",
+      "body": "You can keep a different setup for each kind of work and pass a rhythm to someone else without creating an account.",
+      "items": [
+        {
+          "title": "One timer per embed",
+          "body": "Each embed block runs its own instance with its own settings, buttons and countdown. Two embeds on one Notion page, or one on each page, work independently."
+        },
+        {
+          "title": "Share settings with a link",
+          "body": "Set focus, short break and long break, then copy the embed link. The address carries those three values, so whoever opens it gets the same rhythm ready to start."
+        },
+        {
+          "title": "Settings travel, progress does not",
+          "body": "A copied link shares the setup, not a running countdown or completed periods. Each person starts their own session, and the free timer keeps no history between visits."
+        },
+        {
+          "title": "Update an old embed",
+          "body": "After changing settings here, copy the new link and replace the address in the embed block. An earlier embed keeps the settings it was created with until you replace it."
+        }
+      ]
+    },
+    {
+      "id": "vs-browser-tab",
+      "title": "Embedded timer vs a browser tab",
+      "body": "Both choices run the same focus timer in a browser. The difference is where it sits and what stays visible while you work.",
+      "items": [
+        {
+          "title": "Notion embed",
+          "body": "Keep the countdown beside the notes or task list it belongs to. It uses no extra browser tab, but it is visible only while the Notion page that holds it is open."
+        },
+        {
+          "title": "Browser tab",
+          "body": "Give the timer its own tab or window when you want it beside another app, on a second screen, or when you are working outside Notion."
+        },
+        {
+          "title": "Same controls, same limits",
+          "body": "Start, pause timer, skip and reset work the same way in both places, and both depend on the page staying open. Neither sends a notification after the page or app is closed."
+        },
+        {
+          "title": "Choosing between them",
+          "body": "Use the embed for classes, projects and daily plans kept in Notion. Open the timer in a browser tab for a one-off session or when you need it beside several different windows."
+        }
+      ]
+    },
+    {
+      "id": "example-50-10",
+      "title": "A worked 50/10 example",
+      "body": "Set focus to 50 minutes, short break to 10 minutes and long break to 15 minutes, then start the timer. Here is how four focus periods run from 09:00 when you start each new period as the timer prompts.",
+      "steps": [
+        {
+          "title": "09:00–09:50 · Focus",
+          "body": "First 50-minute focus period. Give it one task, then pause timer if you need a moment before the break."
+        },
+        {
+          "title": "09:50–10:00 · Short break",
+          "body": "Ten minutes away from the screen. Start the next focus period when you return; the timer does not start it for you."
+        },
+        {
+          "title": "10:00–10:50 · Focus",
+          "body": "Second focus period. When it ends at 10:50, you have completed 100 minutes of focus and 110 minutes have passed since 09:00."
+        },
+        {
+          "title": "10:50–11:00 · Short break",
+          "body": "Second short break. Two periods remain before the long break."
+        },
+        {
+          "title": "11:00–11:50 · Focus",
+          "body": "Third focus period. At 11:50 you have logged 150 minutes of focus."
+        },
+        {
+          "title": "11:50–12:00 · Short break",
+          "body": "Third short break; 180 minutes have elapsed."
+        },
+        {
+          "title": "12:00–12:50 · Focus",
+          "body": "Fourth focus period. Starting the break now marks the end of the set and the timer offers the long break."
+        },
+        {
+          "title": "12:50–13:05 · Long break",
+          "body": "After four focus periods, the default long break is 15 minutes. The whole run takes 245 minutes: 200 minutes of focus and 45 minutes of breaks."
+        }
+      ]
     }
   ],
   "faq": [
