@@ -1,8 +1,8 @@
 {
-  "title": "Notion Pomodoro Timer | About",
-  "description": "About this independent timer for people who study with Notion.",
+  "title": "Notion Pomodoro Timer — About",
+  "description": "About Notion Pomodoro Timer: an independent focus timer for people who study and work with Notion.",
   "h1": "About Notion Pomodoro Timer",
-  "heroText": "Notion Pomodoro Timer is for people who want to organize focused study alongside their notes.",
+  "heroText": "Notion Pomodoro Timer is for people who want to make time for focused work beside their Notion notes.",
   "ctas": [
     {
       "label": "Try the focus timer",
@@ -12,19 +12,19 @@
   ],
   "sections": [
     {
-      "id": "how-it-works",
+      "id": "method",
       "title": "How it works",
-      "body": "The timer reads the durations you choose, runs the countdown in your browser and returns the remaining time and completion feedback. Browser restrictions can affect background sound and alerts."
+      "body": "The tool reads your chosen timing settings in your browser and returns a focus and break countdown with a link you can embed. [Notion's embed guide](https://www.notion.com/help/embed-and-connect-other-apps) describes how external content appears in a page."
     },
     {
       "id": "scope",
       "title": "What it leaves out",
-      "body": "It does not write to Notion databases or monitor teams. It is independent and is not affiliated with Notion."
+      "body": "The product does not write to Notion databases or monitor teams. It focuses on a personal timer instead."
     },
     {
       "id": "owner",
       "title": "Who runs it",
-      "body": "This is an independent site run by its owner. Use the [contact form](/contact/) to send a question or report a problem."
+      "body": "Notion Pomodoro Timer is an independent site run by its owner. It is not affiliated with or endorsed by Notion; [contact the site](/contact/) with a question about the timer."
     }
   ],
   "schema": {
@@ -36,7 +36,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Timer",
+            "name": "Notion Pomodoro Timer",
             "item": "https://site.example/"
           },
           {

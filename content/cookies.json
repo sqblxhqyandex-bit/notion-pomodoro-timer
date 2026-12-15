@@ -1,25 +1,23 @@
 {
-  "title": "Cookie Policy — Notion Pomodoro Timer",
-  "description": "Cookie Policy for Notion Pomodoro Timer: data practices, commitments, and how to reach the operator.",
+  "title": "Notion Pomodoro Timer Cookie Policy",
+  "description": "Read about browser storage and contact us with cookie questions.",
   "h1": "Cookie Policy",
-  "heroText": "This page states the cookie policy for Notion Pomodoro Timer. Practices change only after this page is updated.",
+  "heroText": "This page explains browser storage and how to ask questions about it.",
   "ctas": [],
   "sections": [
     {
-      "id": "cookies",
-      "title": "Cookies",
-      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "id": "storage",
+      "title": "Browser storage",
+      "body": "Your browser may store information needed to remember your settings. You can manage stored site data in your browser settings."
     },
     {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "id": "questions",
+      "title": "Questions and requests",
+      "body": "See the [privacy policy](/privacy/) for information requests, or use the [contact form](/contact/) to ask about cookies."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Cookie Policy",
-    "dateModified": "2026-12-13"
+    "@type": "WebPage"
   }
 }

@@ -1,6 +1,6 @@
 {
   "title": "Notion Pomodoro Timer",
-  "description": "Run a focus timer, customize your rhythm and embed it in your Notion page.",
+  "description": "Run a focus timer, customize your rhythm, and embed it in Notion.",
   "brandName": "Notion Pomodoro Timer",
   "domain": "notion-pomodoro-timer.shipsite-preview.dev",
   "language": "en",
@@ -42,7 +42,7 @@
       "copyContractRef": "copy:f4770d4bad45af3a40cc5452ed7f61c9ee2d8bea0b7fec4e872612a25467a444",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-13"
+      "lastModified": "2026-12-15"
     },
     {
       "path": "/pricing/",
@@ -253,10 +253,10 @@
   "navGroups": [],
   "navMore": [],
   "design": {
-    "background": "#087467",
-    "surface": "#ffffff",
-    "text": "#102e2a",
-    "accent": "#07564d",
+    "background": "#e9a9b8",
+    "surface": "#fff9fb",
+    "text": "#301c28",
+    "accent": "#70334d",
     "font": "system-ui, sans-serif"
   },
   "visual": {
@@ -266,13 +266,13 @@
     "radiusFamily": "",
     "buttonGeometry": "",
     "surfaceTreatment": "",
+    "backgroundTexture": "",
     "dataDisplay": "",
     "iconLanguage": "",
     "sectionSequence": [],
     "density": "comfortable",
     "motion": "subtle",
     "motionMotifs": [
-      "",
       ""
     ],
     "typeScale": 1.25,
@@ -281,41 +281,44 @@
     "contentMeasure": 80,
     "maxWidth": 1200,
     "colors": {
-      "background": "#087467",
-      "surface": "#ffffff",
-      "text": "#102e2a",
-      "accent": "#07564d",
-      "secondary": "#d9f1eb",
+      "background": "#e9a9b8",
+      "surface": "#fff9fb",
+      "text": "#301c28",
+      "accent": "#70334d",
+      "secondary": "#775461",
       "gradient": {
         "angle": 150,
-        "from": "#087064",
-        "to": "#086b5f"
+        "from": "#da9bab",
+        "to": "#c58698"
       },
-      "font": "'DM Sans', sans-serif",
+      "font": "'Plus Jakarta Sans', sans-serif",
       "headingFont": "'DM Sans', sans-serif"
     },
     "variantDefaults": {
-      "tool": ""
+      "tool": "",
+      "select": "",
+      "slider": ""
     },
     "aestheticDirection": "",
     "customDialect": {
       "space": {
-        "related": 0.9,
+        "related": 0.8,
         "group": 1,
         "section": 1.1
       },
+      "headingTracking": "-0.01em",
       "displayFloorBoost": 1,
       "textureOpacity": 0,
       "motion": {
         "duration": 0.8,
-        "distance": 0.8,
+        "distance": 0.7,
         "ease": "ease-out"
       }
     },
     "firstScreenBrief": "",
     "brandVoice": {
-      "headline": "Make room for focus.",
-      "lede": "Run a focus and break timer beside your notes, then embed the rhythm that works for you."
+      "headline": "Give your attention a beginning.",
+      "lede": "Run a focus session, take a break, and place your timer beside your notes."
     },
     "signatureObject": "",
     "subjectInventory": []
@@ -329,13 +332,17 @@
         },
         {
           "type": "hero",
-          "label": "Notion Pomodoro Timer"
+          "variant": "紧凑标题，工具前无导语"
         },
         {
           "type": "tool",
-          "variant": "大读数与真实阶段进度同处一块计时面",
+          "variant": "大数字与实际进度条共处一个界面，设置折叠，复制紧邻",
           "source": "timer",
           "capability": "focus-timer"
+        },
+        {
+          "type": "prose",
+          "source": "timer"
         },
         {
           "type": "steps",
@@ -343,7 +350,11 @@
         },
         {
           "type": "prose",
-          "source": "use-cases"
+          "source": "study"
+        },
+        {
+          "type": "prose",
+          "source": "breaks"
         },
         {
           "type": "prose",
@@ -351,11 +362,12 @@
         },
         {
           "type": "prose",
-          "source": "choose-plan"
+          "source": "plans"
         },
         {
           "type": "actions",
-          "source": "start-again"
+          "variant": "链接返回本页计时器",
+          "source": "closing"
         },
         {
           "type": "footer"
@@ -376,7 +388,7 @@
           },
           {
             "type": "cards",
-            "variant": "并列方案、账期切换和各自结账动作",
+            "variant": "免费与收费方案并列，单一账期切换",
             "source": "plans"
           },
           {
@@ -406,11 +418,7 @@
           },
           {
             "type": "prose",
-            "source": "how-it-works"
-          },
-          {
-            "type": "media",
-            "source": "scope"
+            "source": "method"
           },
           {
             "type": "prose",
@@ -419,6 +427,10 @@
           {
             "type": "prose",
             "source": "owner"
+          },
+          {
+            "type": "actions",
+            "label": "Try the focus timer"
           },
           {
             "type": "footer"
@@ -438,16 +450,15 @@
           },
           {
             "type": "actions",
-            "variant": "真实联系表单及发送状态",
-            "source": "timer-support"
+            "variant": "站点可用的联系表单及发送状态"
           },
           {
             "type": "prose",
-            "source": "other-requests"
+            "source": "help"
           },
           {
             "type": "prose",
-            "source": "outside-scope"
+            "source": "scope"
           },
           {
             "type": "footer"
@@ -495,11 +506,7 @@
           },
           {
             "type": "prose",
-            "source": "plans"
-          },
-          {
-            "type": "prose",
-            "source": "independence"
+            "source": "payments"
           },
           {
             "type": "footer"
@@ -523,7 +530,7 @@
           },
           {
             "type": "prose",
-            "source": "choices"
+            "source": "questions"
           },
           {
             "type": "footer"
@@ -543,11 +550,11 @@
           },
           {
             "type": "prose",
-            "source": "request"
+            "source": "cancel"
           },
           {
             "type": "prose",
-            "source": "review"
+            "source": "refunds"
           },
           {
             "type": "footer"
@@ -564,13 +571,17 @@
           },
           {
             "type": "hero",
-            "label": "Notion Pomodoro Timer"
+            "variant": "紧凑标题，工具前无导语"
           },
           {
             "type": "tool",
-            "variant": "大读数与真实阶段进度同处一块计时面",
+            "variant": "大数字与实际进度条共处一个界面，设置折叠，复制紧邻",
             "source": "timer",
             "capability": "focus-timer"
+          },
+          {
+            "type": "prose",
+            "source": "timer"
           },
           {
             "type": "steps",
@@ -578,7 +589,11 @@
           },
           {
             "type": "prose",
-            "source": "use-cases"
+            "source": "study"
+          },
+          {
+            "type": "prose",
+            "source": "breaks"
           },
           {
             "type": "prose",
@@ -586,11 +601,12 @@
           },
           {
             "type": "prose",
-            "source": "choose-plan"
+            "source": "plans"
           },
           {
             "type": "actions",
-            "source": "start-again"
+            "variant": "链接返回本页计时器",
+            "source": "closing"
           },
           {
             "type": "footer"
@@ -623,33 +639,135 @@
           "kind": "number",
           "label": "Long break minutes",
           "required": true
-        }
-      ],
-      "output": {
-        "label": "Timer",
-        "description": "实时倒计时、阶段进度及保留设置的可复制嵌入地址；默认 25、5、15 分钟，四轮后长休。使用结束时间戳恢复，暂停保存剩余时间；结束时宣布下一阶段，不保证关闭页面后的通知。"
-      },
-      "acceptance": [
+        },
         {
-          "id": "default",
-          "given": {
-            "focus": "25",
-            "short": "5",
-            "long": "15"
-          },
-          "expect": [
+          "id": "rounds",
+          "kind": "number",
+          "label": "Sessions before long break",
+          "required": true
+        },
+        {
+          "id": "theme",
+          "kind": "select",
+          "label": "Theme",
+          "required": true,
+          "options": [
             {
-              "kind": "contains",
-              "value": "25:00"
+              "value": "light",
+              "label": "Light"
+            },
+            {
+              "value": "dark",
+              "label": "Dark"
             }
           ]
         },
         {
-          "id": "custom",
+          "id": "task",
+          "kind": "text",
+          "label": "Task"
+        }
+      ],
+      "output": {
+        "label": "Timer",
+        "description": "显示倒计时、模式、进度、完成反馈和带设置的可复制嵌入链接。以结束时间戳校准刷新与后台恢复；声音默认关闭且受浏览器限制。测试时人工检查复制链接后在新页面恢复设置、到时反馈及后台恢复误差。"
+      },
+      "acceptance": [
+        {
+          "id": "start-pause-resume",
+          "given": {
+            "focus": "25",
+            "short": "5",
+            "long": "15",
+            "rounds": "4",
+            "theme": "light"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait",
+              "ms": 1000
+            },
+            {
+              "do": "assert-text",
+              "target": "@primary",
+              "contains": "Pause"
+            },
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "assert-text",
+              "target": "@primary",
+              "contains": "Start"
+            }
+          ]
+        },
+        {
+          "id": "reset",
+          "given": {
+            "focus": "25",
+            "short": "5",
+            "long": "15",
+            "rounds": "4",
+            "theme": "light"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait",
+              "ms": 1000
+            },
+            {
+              "do": "click",
+              "target": "Reset"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "25:00"
+            }
+          ]
+        },
+        {
+          "id": "skip",
+          "given": {
+            "focus": "25",
+            "short": "5",
+            "long": "15",
+            "rounds": "4",
+            "theme": "light"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "Skip"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "05:00"
+            }
+          ]
+        },
+        {
+          "id": "settings",
           "given": {
             "focus": "50",
             "short": "10",
-            "long": "15"
+            "long": "15",
+            "rounds": "4",
+            "theme": "dark"
           },
           "expect": [
             {
@@ -657,11 +775,33 @@
               "value": "50:00"
             }
           ]
+        },
+        {
+          "id": "copy-link",
+          "given": {
+            "focus": "25",
+            "short": "5",
+            "long": "15",
+            "rounds": "4",
+            "theme": "light"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "Copy link"
+            },
+            {
+              "do": "assert-text",
+              "target": "[role=status]",
+              "contains": "Copied"
+            }
+          ]
         }
       ],
       "execution": "client",
       "privacy": "in-browser",
-      "privacyNote": "Timer settings and countdown run in your browser."
+      "privacyNote": "Timer settings and session data stay in your browser unless you choose to share the embed link."
     }
   ],
   "runtimeRequirements": {
@@ -681,10 +821,10 @@
   "demandSelectionHash": "e5397770a3b6a61dd1db697c3dbae2de5e5f9c2aa224c53adfbd055c2d6ce29a",
   "assetPlan": [
     {
-      "path": "/images/entities/usage-per-month.svg",
-      "subject": "Usage per month",
+      "path": "/images/entities/focus-and-break-timer.svg",
+      "subject": "Focus and break timer",
       "purpose": "",
-      "alt": "Usage per month",
+      "alt": "Focus and break timer",
       "source": "ai-generated-original",
       "sourcePage": null,
       "license": "ai-generated-original",
@@ -693,16 +833,16 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "Usage per month",
+      "recordKey": "Focus and break timer",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     },
     {
-      "path": "/images/entities/saved-sessions-per-month.svg",
-      "subject": "Saved sessions per month",
+      "path": "/images/entities/session-history.svg",
+      "subject": "Session history",
       "purpose": "",
-      "alt": "Saved sessions per month",
+      "alt": "Session history",
       "source": "ai-generated-original",
       "sourcePage": null,
       "license": "ai-generated-original",
@@ -711,16 +851,16 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "Saved sessions per month",
+      "recordKey": "Session history",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     },
     {
-      "path": "/images/entities/history-days.svg",
-      "subject": "History days",
+      "path": "/images/entities/recorded-sessions.svg",
+      "subject": "Recorded sessions",
       "purpose": "",
-      "alt": "History days",
+      "alt": "Recorded sessions",
       "source": "ai-generated-original",
       "sourcePage": null,
       "license": "ai-generated-original",
@@ -729,16 +869,16 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "History days",
+      "recordKey": "Recorded sessions",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     },
     {
-      "path": "/images/entities/saved-profiles.svg",
-      "subject": "Saved profiles",
+      "path": "/images/entities/saved-themes.svg",
+      "subject": "Saved themes",
       "purpose": "",
-      "alt": "Saved profiles",
+      "alt": "Saved themes",
       "source": "ai-generated-original",
       "sourcePage": null,
       "license": "ai-generated-original",
@@ -747,13 +887,13 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "Saved profiles",
+      "recordKey": "Saved themes",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     }
   ],
-  "recipeCss": ":root{--background:#087467;--surface:#ffffff;--text:#102e2a;--accent:#07564d;--on-accent:#ffffff;--surface-alt:#d9f1eb;--line:#42766e;--radius:12px;font-family:'DM Sans',sans-serif}body{background:var(--background);color:#ffffff}.ss-tool,.ss-section,.ss-footer{background:var(--surface);color:var(--text)}button:hover{filter:brightness(.85)}button:active{filter:brightness(.7)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #102e2a;outline-offset:3px}button:disabled{opacity:.5}input:hover{border-color:#07564d}@media (prefers-reduced-motion:reduce){*{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}",
+  "recipeCss": ":root{--background:#e9a9b8;--surface:#fff9fb;--text:#301c28;--accent:#70334d;--on-accent:#ffffff;--line:#775461;--radius:16px}body{background:var(--background);color:var(--text);font-family:'Plus Jakarta Sans',sans-serif}h1,h2,h3{font-family:'DM Sans',sans-serif}a{color:#512039}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #301c28;outline-offset:3px}.ss-tool{background:var(--surface);border-radius:var(--radius)}.ss-primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:8px}.ss-primary:hover{background:#512039}.ss-primary:active{background:#391126}.ss-primary:disabled{opacity:.5}input,select,textarea{border:2px solid #775461;border-radius:6px}summary{cursor:pointer}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
     "executableCapabilityIds": [
@@ -764,6 +904,7 @@
     "backendMode": "WORKER_REQUIRED"
   },
   "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&display=swap",
     "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap"
   ],
   "ogImage": null,
@@ -779,7 +920,12 @@
         {
           "label": "Pricing",
           "href": "/pricing/"
-        },
+        }
+      ]
+    },
+    {
+      "title": "Information",
+      "links": [
         {
           "label": "About",
           "href": "/about/"
@@ -823,5 +969,6 @@
   "analyticsTags": {
     "ga4": "G-S9RV1YVXB6"
   },
-  "googleSiteVerification": "1jYT9ergmdcUQZuJN8o51Gho1Rk304IqDqzlMcekORI"
+  "googleSiteVerification": "1jYT9ergmdcUQZuJN8o51Gho1Rk304IqDqzlMcekORI",
+  "attribution": false
 }

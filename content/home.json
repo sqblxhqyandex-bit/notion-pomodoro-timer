@@ -42,27 +42,35 @@
     {
       "id": "embed",
       "title": "Add it to Notion",
-      "body": "Place the timer widget on the page where you study or plan. [Notion’s embed guide](https://www.notion.com/help/embed-and-connect-other-apps) explains how to add and arrange embedded content.",
+      "body": "The timer works right here, and the same embed link can sit on the Notion page where you study or plan. You can finish the whole setup on this page without leaving for another guide.",
       "steps": [
         {
-          "title": "Try your rhythm",
-          "body": "Run the timer here first and decide which focus and break lengths fit the task. You can pause, reset or skip a period when your plans change."
+          "title": "Set your rhythm",
+          "body": "Pick your focus, short break and long break lengths in the timer above, then run one period to check the pace suits your task. You can pause, reset or skip a period whenever your plans change."
         },
         {
-          "title": "Copy the link",
-          "body": "Copy the embed link after setting the timer up. The link carries the timer settings, so keep the complete address when you paste it."
+          "title": "Copy the embed link",
+          "body": "Select Copy embed link in the timer. The link carries your focus and break settings, so paste the whole address rather than retyping it. [Back to the timer](/#focus-tool)"
         },
         {
-          "title": "Create the embed",
-          "body": "Open your Notion page, add an embed block, paste the address and create the embed. Place it near the notes or task list you intend to use."
+          "title": "Create the embed in Notion",
+          "body": "Open your Notion page, type /embed and choose Embed, then paste the address and confirm. Place the block next to the notes or task list you are working from. [Back to the timer](/#focus-tool)"
         },
         {
-          "title": "Fit your page",
-          "body": "Resize the block to give the countdown and its actions enough room. Start a session inside the embedded timer to check that it is usable in your layout."
+          "title": "What you should see after pasting",
+          "body": "Once the block loads you should see the countdown and its buttons inside it. If you only get a plain text link, it was probably saved as a bookmark: add a fresh embed block and paste the full address again. [Back to the timer](/#focus-tool)"
+        },
+        {
+          "title": "Fit the block to your page",
+          "body": "Resize the block so the countdown and every button are visible and easy to tap, including in a narrow window or on a phone. Start a session inside the embedded timer and confirm the buttons are reachable. [Back to the timer](/#focus-tool)"
         },
         {
           "title": "Update a setup",
-          "body": "When you change settings here, copy the new link and replace the old embed. An earlier link does not update itself when you make a new one."
+          "body": "An earlier link does not change when you make a new one. When you adjust your focus or break lengths, copy the new embed link and replace the old address in the block. [Back to the timer](/#focus-tool)"
+        },
+        {
+          "title": "Continue your next round",
+          "body": "[Return to the timer](/#focus-tool) to start another focus period, or to copy a fresh link after changing the pace."
         }
       ]
     },
@@ -104,7 +112,7 @@
         },
         {
           "title": "If an embed fails",
-          "body": "Check that the full link was pasted into an embed rather than a bookmark. Try the page in a browser, then [contact support](/contact/) with what happened and the device you used."
+          "body": "Check that the full link was pasted into an embed block rather than a bookmark, then retry the steps above in a browser. If it still does not load, [contact support](/contact/) with what happened and the device you used."
         }
       ]
     },
@@ -120,7 +128,7 @@
       "items": [
         {
           "title": "Start focusing",
-          "body": "[Start focusing](/#timer)"
+          "body": "[Start focusing](/#focus-tool)"
         }
       ]
     }

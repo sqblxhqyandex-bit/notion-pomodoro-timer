@@ -1,24 +1,37 @@
 {
-  "title": "Notion Pomodoro Timer | Contact",
+  "title": "Notion Pomodoro Timer Contact",
   "description": "Contact Notion Pomodoro Timer about the timer, billing or privacy.",
   "h1": "Contact",
-  "heroText": "Write to Notion Pomodoro Timer using the form on this page.",
+  "heroText": "Write to us using the form on this page.",
   "ctas": [],
   "sections": [
     {
-      "id": "timer-support",
-      "title": "Timer support",
-      "body": "For a focus session or short break that looks wrong, include the settings you used, the result and what you expected. For example, tell us if a break set to 5 minutes or an attempt to pause the timer behaved differently than expected."
+      "id": "help",
+      "title": "How we can help",
+      "body": "Tell us what you need help with and include enough detail for us to investigate.",
+      "items": [
+        {
+          "title": "Timer result",
+          "body": "For a focus session or pause timer problem, include your input, such as 5 minutes, what happened and the result you expected."
+        },
+        {
+          "title": "Feature suggestion",
+          "body": "Describe the feature you need and how it would help your routine."
+        },
+        {
+          "title": "Plans and billing",
+          "body": "For a payment question, include the plan and transaction date, but never send card details in your message."
+        },
+        {
+          "title": "Privacy",
+          "body": "For a privacy or deletion request, describe the information involved and how we can identify your request."
+        }
+      ]
     },
     {
-      "id": "other-requests",
-      "title": "Other requests",
-      "body": "For a feature suggestion, describe what you need. For a billing or privacy request, include the account details needed to locate it, but never send payment card details in your message. Review our [privacy policy](/privacy/) for more information."
-    },
-    {
-      "id": "outside-scope",
-      "title": "What we cannot do",
-      "body": "We cannot change your Notion account or troubleshoot services operated by Notion."
+      "id": "scope",
+      "title": "Other support",
+      "body": "We cannot provide support for your Notion account or workspace. Return to the [free timer](/) for the widget."
     }
   ],
   "schema": {

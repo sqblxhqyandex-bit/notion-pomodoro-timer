@@ -1,9 +1,9 @@
 {
   "available": [
-    "/images/entities/usage-per-month.svg",
-    "/images/entities/saved-sessions-per-month.svg",
-    "/images/entities/history-days.svg",
-    "/images/entities/saved-profiles.svg"
+    "/images/entities/focus-and-break-timer.svg",
+    "/images/entities/session-history.svg",
+    "/images/entities/recorded-sessions.svg",
+    "/images/entities/saved-themes.svg"
   ],
   "missing": []
 }
