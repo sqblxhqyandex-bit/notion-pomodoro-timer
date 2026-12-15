@@ -8,7 +8,7 @@
     {
       "id": "plans",
       "title": "Plans",
-      "body": "Find the plan that fits your routine.",
+      "body": "Find the plan that fits your routine. The free timer needs no account. Paid plans are coming soon: cancel any time, and refund requests go through the [contact form](/contact/) — see the [refund policy](/refund/).",
       "items": [
         {
           "title": "Free",
@@ -70,7 +70,7 @@
     {
       "id": "faq",
       "title": "Billing questions",
-      "body": "Secure checkout. Cancel anytime."
+      "body": "Cancel any time. Refund requests go through the [contact form](/contact/) — see the [refund policy](/refund/)."
     }
   ],
   "faq": [

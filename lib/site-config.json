@@ -819,5 +819,20 @@
       "own_domain",
       "google_sign_in"
     ]
+  },
+  "analyticsTags": {
+    "ga4": "G-S9RV1YVXB6"
+  },
+  "googleSiteVerification": "1jYT9ergmdcUQZuJN8o51Gho1Rk304IqDqzlMcekORI",
+  "conversion": {
+    "parameters": {},
+    "bounds": {},
+    "experiment": null,
+    "proof": {
+      "usage": "live",
+      "testimonials": "off",
+      "showcase": "off",
+      "hidden_outputs": []
+    }
   }
 }
