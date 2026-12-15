@@ -959,6 +959,7 @@
     }
   ],
   "footerNote": "An independent site, not affiliated with or endorsed by Notion.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -969,6 +970,5 @@
   "analyticsTags": {
     "ga4": "G-S9RV1YVXB6"
   },
-  "googleSiteVerification": "1jYT9ergmdcUQZuJN8o51Gho1Rk304IqDqzlMcekORI",
-  "attribution": false
+  "googleSiteVerification": "1jYT9ergmdcUQZuJN8o51Gho1Rk304IqDqzlMcekORI"
 }
