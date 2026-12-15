@@ -42,7 +42,7 @@
     {
       "id": "embed",
       "title": "Add it to Notion",
-      "body": "Place the timer widget on the page where you study or plan. You can finish the whole setup on this page: set your rhythm, copy the embed link, then paste that address into an embed block in Notion. The steps below are all you need — nothing opens on another site.",
+      "body": "Place the timer widget on the page where you study or plan. [Notion’s embed guide](https://www.notion.com/help/embed-and-connect-other-apps) explains how to add and arrange embedded content.",
       "steps": [
         {
           "title": "Try your rhythm",
@@ -54,19 +54,15 @@
         },
         {
           "title": "Create the embed",
-          "body": "Open your Notion page, type /embed, paste the address and press Enter to create the block. Place it near the notes or task list you intend to use."
+          "body": "Open your Notion page, add an embed block, paste the address and create the embed. Place it near the notes or task list you intend to use."
         },
         {
           "title": "Fit your page",
-          "body": "Drag the block edge to give the countdown and its actions enough room. Start a session inside the embedded timer to check that it is usable in your layout."
+          "body": "Resize the block to give the countdown and its actions enough room. Start a session inside the embedded timer to check that it is usable in your layout."
         },
         {
           "title": "Update a setup",
           "body": "When you change settings here, copy the new link and replace the old embed. An earlier link does not update itself when you make a new one."
-        },
-        {
-          "title": "Back to the timer",
-          "body": "With the embed in place, [return to the timer on this page](/#timer) to start your next session, or start it inside the Notion block — both run the same focus and break lengths."
         }
       ]
     },
