@@ -42,7 +42,7 @@
       "copyContractRef": "copy:f4770d4bad45af3a40cc5452ed7f61c9ee2d8bea0b7fec4e872612a25467a444",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-13"
+      "lastModified": "2026-12-15"
     },
     {
       "path": "/pricing/",
@@ -819,5 +819,10 @@
       "own_domain",
       "google_sign_in"
     ]
-  }
+  },
+  "attribution": false,
+  "analyticsTags": {
+    "ga4": "G-S9RV1YVXB6"
+  },
+  "googleSiteVerification": "1jYT9ergmdcUQZuJN8o51Gho1Rk304IqDqzlMcekORI"
 }
