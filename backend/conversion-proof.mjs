@@ -31,20 +31,26 @@ export async function conversionProof(env) {
 
   // Only real results count: an automated browser's events carry probe: 1 (lib/shipsite-events.ts) and are never proof.
   let count = 0;
+  let sessions = 0;
   if (PROOF.usage === "live" && env && env.DB) {
     try {
       const row = await env.DB.prepare(
-        `SELECT COUNT(*) AS n FROM shipsite_events
-          WHERE name = 'task_complete'
+        `SELECT
+           SUM(CASE WHEN name = 'task_complete' THEN 1 ELSE 0 END) AS done,
+           SUM(CASE WHEN name = 'task_start' THEN 1 ELSE 0 END) AS started
+         FROM shipsite_events
+          WHERE name IN ('task_complete', 'task_start')
             AND occurred_at >= ?
             AND props NOT LIKE '%"probe":1%'
             AND props NOT LIKE '%"probe": 1%'`
       )
         .bind(from.toISOString())
         .first();
-      count = Number(row?.n || 0);
+      count = Number(row?.done || 0);
+      sessions = Number(row?.started || 0);
     } catch {
       count = 0;
+      sessions = 0;
     }
   }
 
@@ -54,6 +60,7 @@ export async function conversionProof(env) {
         switch: PROOF.usage,
         window_days: WINDOW_DAYS,
         count,
+        sessions,
         from: from.toISOString(),
         to: now.toISOString(),
       },

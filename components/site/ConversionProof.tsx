@@ -7,7 +7,7 @@ import { useEffect, useState } from "react";
 
 type ProofItem = Record<string, unknown>;
 type Proof = {
-  usage?: { switch?: string; window_days?: number; count?: number };
+  usage?: { switch?: string; window_days?: number; count?: number; sessions?: number };
   testimonials?: { switch?: string; items?: ProofItem[] };
   showcase?: { switch?: string; items?: ProofItem[] };
   hidden_outputs?: string[];
@@ -35,6 +35,7 @@ export function ConversionProof(): React.ReactElement | null {
 
   const days = Number(proof.usage?.window_days) > 0 ? Number(proof.usage?.window_days) : 7;
   const count = proof.usage?.switch === "live" ? Math.max(0, Number(proof.usage?.count) || 0) : 0;
+  const sessions = proof.usage?.switch === "live" ? Math.max(0, Number(proof.usage?.sessions) || 0) : 0;
   const testimonials =
     proof.testimonials?.switch === "live"
       ? (proof.testimonials.items ?? []).filter((item) => text(item.quote) || text(item.text))
@@ -44,13 +45,17 @@ export function ConversionProof(): React.ReactElement | null {
       ? (proof.showcase.items ?? []).filter((item) => text(item.title) || text(item.text))
       : [];
 
-  if (count === 0 && testimonials.length === 0 && showcase.length === 0) return null;
+  if (count === 0 && sessions === 0 && testimonials.length === 0 && showcase.length === 0) return null;
 
   return (
     <section className="conversion-proof" aria-label="Real use of this site" data-conversion-proof="live">
       {count > 0 ? (
         <p data-proof-usage="">
           {count} timer session{count === 1 ? "" : "s"} completed on this site in the last {days} days.
+        </p>
+      ) : sessions > 0 ? (
+        <p data-proof-usage="">
+          {sessions} timer session{sessions === 1 ? "" : "s"} started on this site in the last {days} days.
         </p>
       ) : null}
       {testimonials.length > 0 ? (
